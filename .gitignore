@@ -1,0 +1,15 @@
+# Archivos y carpetas a ignorar por git
+__pycache__/
+*.pyc
+*.pkl
+*.ipynb_checkpoints/
+.DS_Store
+.env
+*.xlsx
+*.csv
+modelo_ticket.pkl
+vectorizador_ticket.pkl
+preprocessed_ticket.csv
+translated_dataset.xlsx
+model_ready.pkl
+Weights/
